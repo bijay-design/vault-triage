@@ -47,3 +47,14 @@ Incoming Support Ticket (ID, Customer, Message)
         └───────────┬───────────┘
                     ▼
          Local Audit Log & GUI
+
+
+## Quick Demo
+
+![VaultTriage Demo](demo.png)
+
+## Contact & Pilot Inquiries
+
+- Email: `cyberhubsoc@gmail.com`
+- GitHub: `@bijay-design`
+
